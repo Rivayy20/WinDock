@@ -1,0 +1,23 @@
+# Build outputs
+build/
+out/
+.vs/
+.cache/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Visual Studio / compiler artifacts
+*.user
+*.suo
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.lib
+*.exp
+
+# Runtime logs
+logs/
+*.log
+phase0_report.log

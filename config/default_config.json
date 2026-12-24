@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "dock": {
+    "iconSize": 48,
+    "magnificationEnabled": true,
+    "magnificationScale": 1.6,
+    "magnificationRadius": 115,
+    "autoHide": false,
+    "autoStart": false,
+    "windowPreviewEnabled": true,
+    "lowMemoryRenderer": true,
+    "statusWidgetEnabled": true,
+    "theme": "liquid_glass"
+  },
+  "animations": {
+    "enabled": true,
+    "minimizeStyle": "genie",
+    "openCloseEnabled": true
+  },
+  "safety": {
+    "emergencyRestoreHotkey": "Ctrl+Alt+Shift+R"
+  },
+  "pinnedApps": []
+}
